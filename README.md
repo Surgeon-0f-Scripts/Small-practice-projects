@@ -1,2 +1,2 @@
-# html-css-Projects
-These are frontend projects without Javascript. As I was starting out , I created these UIs as a beginner. 
+# small-practice-projects
+These are frontend projects. As I was starting out , I created these as a beginner. 
